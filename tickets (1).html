@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Engineering Tickets</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f8fafc; }
+        .ticket-card { transition: transform 0.2s ease; }
+        .ticket-card:hover { transform: translateY(-4px); }
+    </style>
+</head>
+<body class="p-6 md:p-12">
+
+    <header class="max-w-6xl mx-auto mb-12 border-b border-slate-200 pb-6 flex flex-col md:flex-row justify-between items-end gap-4">
+        <div>
+            <h1 class="text-4xl font-extrabold text-slate-900 tracking-tight">Project Backlog</h1>
+            <p class="text-slate-500 mt-2">Product development tickets and user stories.</p>
+        </div>
+        <div class="flex gap-3">
+             <span class="px-4 py-2 bg-slate-200 text-slate-700 rounded-lg text-sm font-bold uppercase tracking-wider">Sprint 12</span>
+        </div>
+    </header>
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+
+        <!-- TICKET 1: Password Recovery -->
+        <div class="ticket-card bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
+            <div class="bg-indigo-600 px-6 py-3 flex justify-between items-center">
+                <span class="text-white text-xs font-bold uppercase tracking-widest">Ticket #1</span>
+                <span class="bg-indigo-400/30 text-white text-[10px] px-2 py-1 rounded border border-white/20 uppercase font-bold">To Do</span>
+            </div>
+            <div class="p-6">
+                <div class="mb-4">
+                    <p class="text-[10px] font-bold text-indigo-500 uppercase tracking-widest mb-1">Title</p>
+                    <h3 class="text-xl font-bold text-slate-800 leading-tight">Password Recovery Flow</h3>
+                </div>
+                
+                <div class="mb-6">
+                    <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-2 flex items-center gap-1">
+                        <i data-lucide="book-open" class="w-3 h-3"></i> User Story
+                    </h4>
+                    <p class="text-slate-600 text-sm leading-relaxed italic bg-slate-50 p-3 rounded-lg border-l-4 border-indigo-500">
+                        "As a user who forgot my password, I want to recover it via email so that I can access my account again."
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Acceptance Criteria</h4>
+                        <ul class="text-xs space-y-1.5 text-slate-600">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-500"></i> User inputs their email address.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-500"></i> System verifies if the email exists.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-500"></i> A recovery link is sent to the user.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-500"></i> Link allows creating a new password.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-500"></i> New password meets security validations.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Tasks / Sub-tasks</h4>
+                        <div class="grid grid-cols-1 gap-1 text-[11px] text-slate-500">
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">1. "Forgot Password" UI form development.</div>
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">2. Implement /forgot-password endpoint.</div>
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">3. Temporary token generation logic.</div>
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">4. Email SMTP service integration.</div>
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">5. Implement /reset-password endpoint.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex justify-between items-center text-xs">
+                <div class="flex gap-4">
+                    <span class="text-slate-400 font-bold uppercase tracking-tighter">Priority: <span class="text-amber-600">High</span></span>
+                    <span class="text-slate-400 font-bold uppercase tracking-tighter">Points: <span class="text-indigo-600">3</span></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- TICKET 2: Profile Update -->
+        <div class="ticket-card bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
+            <div class="bg-emerald-600 px-6 py-3 flex justify-between items-center">
+                <span class="text-white text-xs font-bold uppercase tracking-widest">Ticket #2</span>
+                <span class="bg-emerald-400/30 text-white text-[10px] px-2 py-1 rounded border border-white/20 uppercase font-bold">To Do</span>
+            </div>
+            <div class="p-6">
+                <div class="mb-4">
+                    <p class="text-[10px] font-bold text-emerald-500 uppercase tracking-widest mb-1">Title</p>
+                    <h3 class="text-xl font-bold text-slate-800 leading-tight">Profile Information Update</h3>
+                </div>
+                
+                <div class="mb-6">
+                    <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-2 flex items-center gap-1">
+                        <i data-lucide="book-open" class="w-3 h-3"></i> User Story
+                    </h4>
+                    <p class="text-slate-600 text-sm leading-relaxed italic bg-slate-50 p-3 rounded-lg border-l-4 border-emerald-500">
+                        "As an authenticated user, I want to edit my personal information to keep my data up to date."
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Acceptance Criteria</h4>
+                        <ul class="text-xs space-y-1.5 text-slate-600">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-500"></i> User can modify Name and Email.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-500"></i> Field validations (format, length, etc).</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-500"></i> Changes are saved correctly in the Database.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-500"></i> Update confirmation message is displayed.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Tasks / Sub-tasks</h4>
+                        <div class="grid grid-cols-1 gap-1 text-[11px] text-slate-500">
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">1. Create Profile Edit UI Form.</div>
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">2. Implement /update-profile API endpoint.</div>
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">3. Implement Backend schema validations.</div>
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">4. Update Database records logic.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex justify-between items-center text-xs">
+                <div class="flex gap-4">
+                    <span class="text-slate-400 font-bold uppercase tracking-tighter">Priority: <span class="text-blue-600">Medium</span></span>
+                    <span class="text-slate-400 font-bold uppercase tracking-tighter">Points: <span class="text-indigo-600">2</span></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- TICKET 3: Account Deletion -->
+        <div class="ticket-card bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
+            <div class="bg-rose-600 px-6 py-3 flex justify-between items-center">
+                <span class="text-white text-xs font-bold uppercase tracking-widest">Ticket #3</span>
+                <span class="bg-rose-400/30 text-white text-[10px] px-2 py-1 rounded border border-white/20 uppercase font-bold">To Do</span>
+            </div>
+            <div class="p-6">
+                <div class="mb-4">
+                    <p class="text-[10px] font-bold text-rose-500 uppercase tracking-widest mb-1">Title</p>
+                    <h3 class="text-xl font-bold text-slate-800 leading-tight">Account Deletion Process</h3>
+                </div>
+                
+                <div class="mb-6">
+                    <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-2 flex items-center gap-1">
+                        <i data-lucide="book-open" class="w-3 h-3"></i> User Story
+                    </h4>
+                    <p class="text-slate-600 text-sm leading-relaxed italic bg-slate-50 p-3 rounded-lg border-l-4 border-rose-500">
+                        "As a user, I want to delete my account to stop using the platform and erase my personal data."
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Acceptance Criteria</h4>
+                        <ul class="text-xs space-y-1.5 text-slate-600">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-rose-500"></i> User must explicitly confirm the action.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-rose-500"></i> User data is permanently deleted from Database.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-rose-500"></i> User can no longer log in.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-rose-500"></i> Success confirmation message is shown.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Tasks / Sub-tasks</h4>
+                        <div class="grid grid-cols-1 gap-1 text-[11px] text-slate-500">
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">1. Create "Delete Account" button in settings.</div>
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">2. Implement Confirmation Modal (Double check).</div>
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">3. Implement /delete-account API endpoint.</div>
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">4. Write DB scripts for data purging.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex justify-between items-center text-xs">
+                <div class="flex gap-4">
+                    <span class="text-slate-400 font-bold uppercase tracking-tighter">Priority: <span class="text-rose-600">Low</span></span>
+                    <span class="text-slate-400 font-bold uppercase tracking-tighter">Points: <span class="text-indigo-600">1</span></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- TICKET 4: Product Listing -->
+        <div class="ticket-card bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
+            <div class="bg-amber-600 px-6 py-3 flex justify-between items-center">
+                <span class="text-white text-xs font-bold uppercase tracking-widest">Ticket #4</span>
+                <span class="bg-amber-400/30 text-white text-[10px] px-2 py-1 rounded border border-white/20 uppercase font-bold">To Do</span>
+            </div>
+            <div class="p-6">
+                <div class="mb-4">
+                    <p class="text-[10px] font-bold text-amber-500 uppercase tracking-widest mb-1">Title</p>
+                    <h3 class="text-xl font-bold text-slate-800 leading-tight">Product Catalog List</h3>
+                </div>
+                
+                <div class="mb-6">
+                    <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-2 flex items-center gap-1">
+                        <i data-lucide="book-open" class="w-3 h-3"></i> User Story
+                    </h4>
+                    <p class="text-slate-600 text-sm leading-relaxed italic bg-slate-50 p-3 rounded-lg border-l-4 border-amber-500">
+                        "As a user, I want to see a list of available products so I can browse information before buying."
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Acceptance Criteria</h4>
+                        <ul class="text-xs space-y-1.5 text-slate-600">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-amber-500"></i> Display a list of all products.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-amber-500"></i> Include: Name, Price, and Description.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-amber-500"></i> Data is fetched dynamically from the Database.</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-amber-500"></i> Page loads correctly without UI glitches.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Tasks / Sub-tasks</h4>
+                        <div class="grid grid-cols-1 gap-1 text-[11px] text-slate-500">
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">1. Design and build Catalog List View.</div>
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">2. Implement /products API endpoint.</div>
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">3. Write DB query for product retrieval.</div>
+                            <div class="p-1.5 bg-slate-50 border border-slate-100 rounded">4. Frontend state management for data fetching.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex justify-between items-center text-xs">
+                <div class="flex gap-4">
+                    <span class="text-slate-400 font-bold uppercase tracking-tighter">Priority: <span class="text-amber-600">Medium</span></span>
+                    <span class="text-slate-400 font-bold uppercase tracking-tighter">Points: <span class="text-indigo-600">5</span></span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
